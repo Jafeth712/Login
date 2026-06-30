@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=registro, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+<body>
+    <form action="guardaRegistro.php" method="post">
+
+        <label for="nombre">Nombre</label>
+        <input type="text" name="nombre" id="usuario" required><br><br>
+
+        <label for="contrasena">Contraseña</label>
+        <input type="password" name="contrasena" id="contrasena" required><br><br>
+
+        <label for="estatus">Estatus</label>
+        <input type="text" name="estatus" id="estatus" required><br><br>
+        
+        <label for="tipo_usuario">Tipo de usuario</label>
+        <input type="text" name="tipo_usuario" id="tipo_usuario" required><br><br>
+
+        <label for="permiso">Permiso</label>
+        <input type="text" name="permiso" id="permiso" required><br><br>
+
+        <button type="submit">Guardar</button>
+    </form>
+</body>
+</html>
